@@ -1,6 +1,3 @@
-FAQ (_Frequently Asked Questions_)
-====
-
 ###Connecting to node after reboot
 
 1. **Problem:** I cannot connect to my node after reboot (**e.g.** via SSH or Ping or via the web interface).
