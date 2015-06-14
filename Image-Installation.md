@@ -14,7 +14,7 @@ The suggested installation method for most users is to use a pre-built image.  I
 ## Basic Setup
 1. Connect an Ethernet cable from the Raspberry Pi to your computer (crossover)
 1. Insert SD card in the Raspberry Pi
-1. **Do not connect** any peripherals (HDMI cable, USB WiFi adapter, etc.)
+1. Connect the USB WiFi adapter
 1. Apply power to the Raspberry Pi
 1. Allow 2 minutes for the Raspberry Pi to finish starting up
 1. SSH to the Raspberry Pi with the default IP address and credentials (pi/raspberry): ssh pi@169.254.54.132
@@ -24,7 +24,6 @@ The suggested installation method for most users is to use a pre-built image.  I
 1. Configure the Network settings for the mesh network and the desired mode for the wired Ethernet adapter (LAN/WAN).
 1. Save settings and shutdown
 1. Remove power
-1. Connect the USB WiFi adapter
 1. Apply power to the Raspberry Pi
 1. Allow 2 minutes for the Raspberry Pi to finish starting up
 1. Access the HSMM-Pi web interface at 172.27.2.1 (or whatever internal IP you've assigned it): http://172.27.2.1/
