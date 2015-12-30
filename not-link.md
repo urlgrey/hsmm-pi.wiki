@@ -11,3 +11,4 @@ gateway wifiscan![gatewaywifiscan](http://ww2.sinaimg.cn/mw690/88f70a35gw1ezhif3
 gateway mesh![gatewaymesh](http://ww2.sinaimg.cn/mw690/88f70a35gw1ezhif2qbsfj20ax0gpjrj.jpg)
 
 My question is set out there, why can not connect?
+                                                                       email:55176471@qq.com
