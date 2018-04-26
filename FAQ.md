@@ -1,4 +1,4 @@
-###Connecting to node after reboot
+### Connecting to node after reboot
 
 1. **Problem:** I cannot connect to my node after reboot (**e.g.** via SSH or Ping or via the web interface).
 
@@ -8,4 +8,4 @@
 
 3.  **Question:** Anyone tried any other sort of mesh link(s) than wifi, such as gsm/gprs or dedicated vhf/uhf?
 
-4). **Question:** Installed HSMM-Pi (HSMM-Pi Version: 0.8.1) and trying to login but don't have the required Username/Password. The traditional pi Username/Password doesn't work! Please provide them.
+4. **Question:** Installed HSMM-Pi (HSMM-Pi Version: 0.8.1) and trying to login but don't have the required Username/Password. The traditional pi Username/Password doesn't work! Please provide them.
